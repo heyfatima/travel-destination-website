@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roads of Heaven | Celestial Journeys</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400;1,700&family=Montserrat:wght@300;400;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Roads of Heaven</div>
+        <div class="nav-links">
+            <button onclick="navTo('home')" class="nav-btn active">Home</button>
+            <button onclick="navTo('destinations')" class="nav-btn">Destinations</button>
+            <button onclick="navTo('about')" class="nav-btn">About Us</button>
+            <button onclick="navTo('contact')" class="nav-btn">Talk to Us</button>
+        </div>
+    </nav>
+
+    <section id="home" class="page active">
+        <video autoplay muted loop playsinline id="hero-video">
+            <source src="https://cdn.pixabay.com/video/2019/03/23/22245-326050806_large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <h1 class="main-title">The world is too big <br><span>To stay in one place</span></h1>
+            <div class="hero-btn-container">
+                <button class="mega-journey-btn" onclick="navTo('destinations')">START JOURNEY</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="page theme-bg">
+        <div class="container">
+            <h2 class="section-title centered navy-text">CELESTIAL PORTALS</h2>
+            <div class="dest-grid" id="dest-grid"></div>
+        </div>
+    </section>
+
+    <section id="about" class="page theme-bg">
+        <div class="container">
+            <h2 class="section-title centered navy-text">OUR <em>STORY</em></h2>
+            
+            <div class="about-wrapper">
+                <div class="review-cluster scattered">
+                    <div class="rev-card scat-1"><img src="https://i.pinimg.com/1200x/c2/6b/1c/c26b1c52457b9418de5929f1a2734f96.jpg"><div class="rev-hover-text">"Elegance redefined."<br><span>- Paris</span></div></div>
+                    <div class="rev-card scat-2"><img src="https://i.pinimg.com/736x/ba/d2/1c/bad21cf5916cef590ad5fef5311ebf18.jpg"><div class="rev-hover-text">"Highest standard."<br><span>- Guest</span></div></div>
+                    <div class="rev-card scat-3"><img src="https://i.pinimg.com/1200x/b3/77/1b/b3771b7cea42f83668bf370dd3e45535.jpg"><div class="rev-hover-text">"Absolute perfection."<br><span>- Alps</span></div></div>
+                    <div class="rev-card scat-4"><img src="https://i.pinimg.com/1200x/d8/51/3b/d8513be7a87b85eaf6dafadc266ff914.jpg"><div class="rev-hover-text">"A coastal dream."<br><span>- Amalfi</span></div></div>
+                    <div class="rev-card scat-5"><img src="https://i.pinimg.com/736x/a8/b0/ba/a8b0badc95427934b8d4da62e5635d5f.jpg"><div class="rev-hover-text">"Pure tranquility."<br><span>- Nordic</span></div></div>
+                    <div class="rev-card scat-6"><img src="https://i.pinimg.com/736x/1b/55/04/1b55048b02858426cd3937e0eaddf81a.jpg"><div class="rev-hover-text">"Elite design."<br><span>- Modern</span></div></div>
+                </div>
+
+                <div class="story-sidebar celestial-border">
+                    <div class="editorial-body">
+                        <p class="dropcap">R</p>
+                        <p class="manifesto-para">oads of Heaven was not built to follow paths, but to create them where none existed before. It was born from a celestial premise: that travel is not a change of geography, but an elevation of the human spirit. We believe that the modern traveler seeks more than a destination; they seek a resonance with the infinite.</p>
+                        <p class="manifesto-para">Our journey began with a simple observation: the world is increasingly connected, yet the soul of travel—the wonder, the silence, the profound sense of "being"—is often lost in the noise. We set out to bridge the earth and the ether through hand-picked architectural wonders and hidden natural sanctuaries.</p>
+                        <div class="quote-block">"We do not just book flights; we architect portals to the extraordinary."</div>
+                        <p class="manifesto-para">Our visionaries—<strong>Hafsa, Fatima, Anus, and Huzaifa</strong>—curate with surgical precision. We hand-select the 'unreachable' hidden courtyards of the East and forgotten palaces of the West. Every itinerary is a symphony of luxury and discovery, designed to leave an indelible mark on your history.</p>
+                    </div>
+                    <div class="signature-section">
+                        <div class="sig-line"></div>
+                        <h4 class="navy-text">The Visionaries</h4>
+                        <p class="names navy-text">Hafsa • Fatima • Anus • Huzaifa</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="page">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="https://cdn.pixabay.com/video/2025/07/22/292822_large.mp4" type="video/mp4">
+        </video>
+        <div class="container centered-content container-relative">
+            <div class="celestial-contact-card">
+                <div class="contact-sidebar">
+                    <div class="sidebar-content">
+                        <h3 class="navy-text">GET IN <br><em>TOUCH</em></h3>
+                        <div class="info-block"><small>COORDINATES</small><p>77 Cloud District, Sky Tower HQ</p></div>
+                        <div class="info-block"><small>SECURE LINE</small><p>+1 (888) CELESTIAL</p></div>
+                        <div class="info-block"><small>DIGITAL MAIL</small><p>concierge@roadsofheaven.com</p></div>
+                    </div>
+                </div>
+                <div class="contact-main">
+                    <h2 class="editorial-title centered navy-text">Direct <em>Inquiry</em></h2>
+                    <div class="mandatory-form">
+                        <div class="input-row">
+                            <input type="text" placeholder="FULL NAME *" class="inp-underlined">
+                            <input type="email" placeholder="EMAIL ADDRESS *" class="inp-underlined">
+                        </div>
+                        <textarea placeholder="HOW CAN WE ELEVATE YOUR JOURNEY? *" class="inp-underlined" rows="4"></textarea>
+                        <div class="btn-wrap"><button class="mega-journey-btn" onclick="handleMessage(this)">DISPATCH MESSAGE</button></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="details" class="page theme-bg">
+        <div class="container centered-content">
+            <div class="glass-panel manifest-wide">
+                <h2 class="section-title centered navy-text">MANIFEST REGISTRY</h2>
+                <div class="manifest-grid">
+                    <div class="form-group"><label>IDENTITY</label><input type="text" placeholder="PASSPORT NAME *" class="inp-underlined"><input type="text" placeholder="PASSPORT NO. *" class="inp-underlined"></div>
+                    <div class="form-group"><label>CLASS</label><select class="inp-underlined"><option>CELESTIAL FIRST</option><option>SKY BUSINESS</option></select><input type="date" class="inp-underlined"></div>
+                    <div class="form-group full-width"><label>DISCLOSURES</label><textarea placeholder="DIETARY/MEDICAL *" class="inp-underlined" rows="2"></textarea></div>
+                </div>
+                <button class="mega-journey-btn" style="width: 100%;" onclick="handleBooking(this)">SECURE RESERVATION</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
