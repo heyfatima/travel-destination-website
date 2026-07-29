@@ -8,8 +8,6 @@ https://heyfatima.github.io/travel-destination-website/
 
 ## About
 
-## About
-
 This project is a 5-page travel destination website designed around a celestial, night-sky theme. The goal was to move beyond basic static pages and focus on creating a more immersive, cinematic browsing experience — using layered animations, smooth page transitions, and a dark, atmospheric color palette inspired by space and night travel themes.
 
 Each page was built with attention to visual flow: elements animate into view as the user scrolls or navigates, giving the site a more premium, app-like feel rather than a typical static webpage. The project was built entirely with vanilla HTML, CSS, and JavaScript, without relying on any front-end framework or animation library, in order to practice core web fundamentals and gain a deeper understanding of how animations and transitions work under the hood.
